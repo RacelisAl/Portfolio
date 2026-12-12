@@ -4,7 +4,7 @@
         <meta charset="utf-8"/>
         <meta content="width=device-width,initial-scale=1" name="viewport"/>
         <title>
-            Alex Rivera | Portfolio
+            Al Racelis | Portfolio
         </title>
         <script>
             (() => { let t; try {
@@ -14,11 +14,11 @@
         </script>
         <style>
             :root {
-            --paper: #f8f7f2;
-            --ink: #22251f;
-            --muted: #5c6157;
-            --line: #d9dbd1;
-            --accent: #496440;
+            --paper: #ffffff;
+            --ink: #151515;
+            --muted: #666666;
+            --line: #d4d4d4;
+            --accent: #333333;
         }
 
         * {
@@ -142,7 +142,7 @@
         button {
             background: transparent;
             border: 1px solid var(--line);
-            border-radius: 2rem;
+            border-radius: 0;
             padding: .65rem 1rem;
             color: inherit;
             font: inherit;
@@ -266,7 +266,7 @@
             max-height: none;
             margin: 0;
             border: 0;
-            background: #141614;
+            background: #101010;
             color: #fff;
             padding: clamp(12px,3vw,40px);
         }
@@ -278,7 +278,7 @@
         }
 
         dialog::backdrop {
-            background: #141614;
+            background: #101010;
         }
 
         dialog .viewer {
@@ -344,7 +344,7 @@
                 overflow-x: auto;
             }
 
-            .group[aria-hidden],#motion {
+            .group[aria-hidden] {
                 display: none;
             }
 
@@ -364,7 +364,7 @@
             min-width: 0;
             border: 1px solid var(--line);
             padding: clamp(12px,2vw,22px);
-            border-radius: 12px;
+            border-radius: 0;
         }
 
         .projects h3 {
@@ -377,7 +377,7 @@
             overflow-x: auto;
             scroll-snap-type: x mandatory;
             scrollbar-width: none;
-            border-radius: 6px;
+            border-radius: 0;
         }
 
         .project-slides::-webkit-scrollbar {
@@ -426,7 +426,7 @@
             content: "";
             width: 8px;
             height: 8px;
-            border-radius: 50%;
+            border-radius: 0;
             background: var(--line);
         }
 
@@ -448,25 +448,25 @@
 
         :root {
             color-scheme: light;
-            --paper: #f7f7f5;
-            --ink: #202320;
-            --muted: #626660;
-            --line: #dedfda;
-            --accent: #496440;
-            --surface: #fff;
-            --hover: #edf0e9;
-            --shadow: 0 8px 28px #20232008;
+            --paper: #ffffff;
+            --ink: #151515;
+            --muted: #666666;
+            --line: #d4d4d4;
+            --accent: #333333;
+            --surface: #f2f2f2;
+            --hover: #e5e5e5;
+            --shadow: 0 8px 28px #15151508;
         }
 
         :root[data-theme="dark"] {
             color-scheme: dark;
-            --paper: #141614;
-            --ink: #f0f1ec;
-            --muted: #b2b8af;
-            --line: #353a34;
-            --accent: #b5d2a4;
-            --surface: #1d211e;
-            --hover: #2a3029;
+            --paper: #101010;
+            --ink: #f5f5f5;
+            --muted: #aaaaaa;
+            --line: #383838;
+            --accent: #dddddd;
+            --surface: #202020;
+            --hover: #303030;
             --shadow: 0 8px 28px #0002;
         }
 
@@ -535,7 +535,7 @@
         }
 
         .portrait {
-            border-radius: 20px;
+            border-radius: 0;
         }
 
         .hero h1 {
@@ -546,14 +546,14 @@
             display: inline-block;
             padding: 12px 20px;
             border: 1px solid var(--line);
-            border-radius: 100px;
+            border-radius: 0;
             text-decoration: none;
             background: var(--surface);
         }
 
         .projects article {
             background: var(--surface);
-            border-radius: 20px;
+            border-radius: 0;
             box-shadow: var(--shadow);
             padding: clamp(14px,2.2vw,26px);
             transition: background-color .25s,border-color .25s;
@@ -566,7 +566,7 @@
         }
 
         .project-slides {
-            border-radius: 12px;
+            border-radius: 0;
         }
 
         .slide-controls button {
@@ -588,7 +588,7 @@
         }
 
         .group img {
-            border-radius: 12px;
+            border-radius: 0;
         }
 
         .quote {
@@ -596,7 +596,7 @@
             padding: clamp(2rem,7vw,6rem) clamp(1rem,4vw,3rem);
             background: var(--surface);
             border: 1px solid var(--line);
-            border-radius: 24px;
+            border-radius: 0;
         }
 
         .job:last-child {
@@ -604,7 +604,7 @@
         }
 
         dialog button:hover {
-            background: #303530;
+            background: #303030;
         }
 
         dialog button {
@@ -671,7 +671,7 @@
             max-width: none;
             padding: clamp(12px,2.5vw,24px);
             border: 1px solid var(--line);
-            border-radius: 22px;
+            border-radius: 0;
             background: var(--paper);
             color: var(--ink);
             box-shadow: 0 24px 90px #0005;
@@ -696,7 +696,7 @@
 
         #lightbox .viewer {
             background: var(--line);
-            border-radius: 12px;
+            border-radius: 0;
             overflow: hidden;
             min-height: 0;
             height: min(48dvh,440px);
@@ -765,7 +765,7 @@
         @media (max-width:600px) {
             #lightbox {
                 width: calc(100% - 24px);
-                border-radius: 16px;
+                border-radius: 0;
                 padding: 12px;
             }
 
@@ -926,12 +926,112 @@
             }
 
             .hero .portrait {
-                border-radius: 12px;
+                border-radius: 0;
             }
         }
-        </style>
+        /* Contact links: square, monochrome, responsive. */
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        #contact .contact-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            max-width: 100%;
+            margin: 0;
+            padding: 12px 16px;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-links svg {
+            width: 20px;
+            height: 20px;
+            flex: 0 0 20px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.6;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+        }
+
+        @media (max-width: 480px) {
+            .contact-links { flex-direction: column; align-items: stretch; }
+        }
+        
+        /* Graphic artist edition */
+        .filters,.hero-actions {display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;}
+        .filters button,.hero-actions a {font:inherit;font-size:.82rem;padding:8px 12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:0;cursor:pointer;text-decoration:none;}
+        .filters button[aria-pressed="true"],.hero-actions a:first-child {background:var(--ink);color:var(--paper);}
+        #projectList article[hidden],#emptyProjects[hidden] {display:none!important;}
+        .toolkit-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px;}
+        .toolkit-card {border:1px solid var(--line);display:grid;justify-items:center;gap:10px;padding:20px 5px;text-align:center;font-size:.85rem;}
+        .toolkit-card span {display:grid;place-items:center;width:48px;height:48px;font-size:1.3rem;font-weight:700;}
+        .hero .portrait {filter:grayscale(1);}
+        @media(max-width:600px){#projectList {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;} .project-top h3 {font-size:.85rem;} .filters button,.hero-actions a {font-size:.7rem;padding:6px 8px;} .toolkit-card {font-size:.7rem;} }
+        
+        .skill-heading {margin:28px 0 0;font-size:1rem;}
+        .technical-details {padding:12px 0;display:grid;gap:8px;font-size:.85rem;}
+        .technical-details p {margin:0;}
+        .tech-tags {display:flex;flex-wrap:wrap;gap:5px;}
+        .tech-tags span {border:1px solid var(--line);padding:3px 6px;font-size:.7rem;}
+        @media(max-width:600px){.technical-details {font-size:.75rem;} .tech-tags span {font-size:.65rem;}}
+
+        /* Skill card vibration: visual only, no layout shift. */
+        @keyframes skill-vibrate {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-1.5px) rotate(-0.5deg); }
+            75% { transform: translateX(1.5px) rotate(0.5deg); }
+        }
+        @media (hover: hover) and (pointer: fine) {
+            .toolkit-card:hover { animation: skill-vibrate 180ms linear infinite; }
+        }
+        .toolkit-card:active { animation: skill-vibrate 180ms linear infinite; }
+        @media (prefers-reduced-motion: reduce) {
+            .toolkit-card:hover, .toolkit-card:active { animation: none; }
+        }
+
+/* ===== STICKER ICONS ===== */
+.toolkit-card {gap:16px;padding:24px 8px;}
+.toolkit-card .sticker-icon {display:block;width:48px;height:48px;object-fit:contain;background:transparent;overflow:visible;filter:drop-shadow(0 3px 2px #0004);}
+:root[data-theme="dark"] .toolkit-card .sticker-icon {filter:drop-shadow(0 3px 2px #0007);}
+
+        /* ===== EXPERIENCE PHOTO ===== */
+        .job.job-with-photo {
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 180px);
+            align-items: center;
+            gap: 20px;
+        }
+        .experience-photo {
+            display: block;
+            width: 100%;
+            height: 120px;
+            object-fit: contain;
+            border-radius: 0;
+            background: transparent;
+            filter: drop-shadow(0 5px 6px rgba(0,0,0,.18));
+            transition: transform .25s ease;
+        }
+        .experience-photo:hover { transform: translateY(-5px); }
+        @media (max-width: 650px) {
+            .job.job-with-photo {
+                grid-template-columns: minmax(0, 1fr) 90px;
+                gap: 8px 15px;
+            }
+            .job-with-photo > span { grid-column: 1; grid-row: 1; }
+            .job-with-photo > div { grid-column: 1; grid-row: 2; }
+            .experience-photo { grid-column: 2; grid-row: 1 / 3; height: 90px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .experience-photo { transition: none; }
+            .experience-photo:hover { transform: none; }
+        }
+    </style>
     </head>
-    <body>
+    <body><svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs><filter id="sticker-light" x="-50%" y="-50%" width="200%" height="200%" primitiveUnits="userSpaceOnUse"><feMorphology in="SourceAlpha" operator="dilate" radius="5" result="edge"/><feFlood flood-color="#222222" result="ink"/><feComposite in="ink" in2="edge" operator="in" result="outline"/><feMerge><feMergeNode in="outline"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="sticker-dark" x="-50%" y="-50%" width="200%" height="200%" primitiveUnits="userSpaceOnUse"><feMorphology in="SourceAlpha" operator="dilate" radius="5" result="edge"/><feFlood flood-color="#ffffff" result="ink"/><feComposite in="ink" in2="edge" operator="in" result="outline"/><feMerge><feMergeNode in="outline"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg>
         <header>
             <div class="wrap bar">
                 <a class="brand" href="#home">
@@ -976,19 +1076,17 @@
             <section class="wrap hero">
                 <div>
                     <p class="label">
-                        Independent photographer / Portfolio
+                        Available for creative &amp; technical projects
                     </p>
                     <h1>
-                        Alex Rivera
+                        Graphic Artist &amp; Software Developer.
                     </h1>
                     <p>
-                        I photograph the places we pass through and the little things that make us stop.
+                        Combining creativity and technology through apparel design, digital artwork, and software development.
                     </p>
-                    <a href="#work">
-                        Explore my work ↓
-                    </a>
+                    <div class="hero-actions"><a href="#projects">View my work ↗</a><a href="#contact">Contact me</a></div>
                 </div>
-                <img alt="Sample portrait" class="portrait" onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iMTAwMCI+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjZDdkOGM3Ii8+PGNpcmNsZSBjeD0iNDAwIiBjeT0iMzUwIiByPSIxNTUiIGZpbGw9IiNhNjhkNzMiLz48cGF0aCBkPSJNMjQwIDM1MFEyMDAgMTAwIDQwMCAxNDBUNTYwIDM1MFE1MDAgMjIwIDI0MCAzNTAiIGZpbGw9IiMzNTQwMzkiLz48cGF0aCBkPSJNODAgMTAwMFExMDAgNTcwIDQwMCA1NzBUNzIwIDEwMDAiIGZpbGw9IiM0OTY0NDAiLz48dGV4dCB4PSI0MCIgeT0iOTUwIiBmaWxsPSJ3aGl0ZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiPkRFTU8gUE9SVFJBSVQ8L3RleHQ+PC9zdmc+'" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=850&auto=format&fit=crop"/>
+                <img class="portrait" src="photos/profile/portrait.jpg" alt="Profile portrait">
             </section>
             <!-- ===== WORK ===== -->
             <section id="work">
@@ -1001,9 +1099,6 @@
                             Field notes
                         </h2>
                     </div>
-                    <button aria-controls="gallery" id="motion">
-                        Pause
-                    </button>
                 </div>
                 <div class="window" id="gallery">
                     <div class="track">
@@ -1015,17 +1110,43 @@
             <!-- ===== PROJECTS ===== -->
             <section class="wrap detail" id="projects">
                 <p class="label">
-                    02 / Selected projects
+                    02 / Projects
                 </p>
                 <div class="heading">
                     <h2>
-                        Selected work
+                        Work
                     </h2>
                 </div>
+                <div class="filters" id="filters" aria-label="Project categories"><button type="button" data-filter="All Works" aria-pressed="true">All Works</button><button type="button" data-filter="Jersey" aria-pressed="false">Jersey</button><button type="button" data-filter="Clothing" aria-pressed="false">Clothing</button><button type="button" data-filter="Logo" aria-pressed="false">Logo</button><button type="button" data-filter="Sublimation" aria-pressed="false">Sublimation</button><button type="button" data-filter="Development" aria-pressed="false">Development</button><button type="button" data-filter="Other" aria-pressed="false">Other</button></div>
+                <p id="emptyProjects" hidden>No projects in this category yet.</p>
                 <div class="projects" id="projectList">
                 </div>
             </section>
-            <!-- ===== EXPERIENCE ===== -->
+            <!-- ===== CREATIVE TOOLKIT ===== -->
+<section class="wrap detail" id="toolkit"><p class="label">Creative skills</p><h2>Skills &amp; Technologies.</h2><h3 class="skill-heading">Creative Toolkit</h3><div class="toolkit-grid"><div class="toolkit-card"><img class="sticker-icon" src="icons/photoshop.svg" alt="" width="48" height="48"><strong>Photoshop</strong></div><div class="toolkit-card"><img class="sticker-icon" src="icons/illustrator.svg" alt="" width="48" height="48"><strong>Illustrator</strong></div><div class="toolkit-card"><img class="sticker-icon" src="icons/coreldraw.svg" alt="" width="48" height="48"><strong>CorelDRAW</strong></div><div class="toolkit-card"><img class="sticker-icon" src="icons/capcut.svg" alt="" width="48" height="48"><strong>CapCut</strong></div><div class="toolkit-card"><img class="sticker-icon" src="icons/davinci-resolve.svg" alt="" width="48" height="48"><strong>DaVinci Resolve</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/canva.svg" alt="" width="48" height="48"><strong>Canva</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/figma.svg" alt="" width="48" height="48"><strong>Figma</strong></div></div>
+<h3 class="skill-heading">Programming &amp; Web Languages</h3>
+<div class="toolkit-grid">
+<div class="toolkit-card"><img class="sticker-icon" src="icons/python.svg" alt="" width="48" height="48"><strong>Python</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/javascript.svg" alt="" width="48" height="48"><strong>JavaScript</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/csharp.svg" alt="" width="48" height="48"><strong>C#</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/html.svg" alt="" width="48" height="48"><strong>HTML</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/css.svg" alt="" width="48" height="48"><strong>CSS</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/php.svg" alt="" width="48" height="48"><strong>PHP</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/sql.svg" alt="" width="48" height="48"><strong>SQL</strong></div>
+</div>
+<h3 class="skill-heading">Frameworks, Libraries &amp; Tools</h3>
+<div class="toolkit-grid">
+<div class="toolkit-card"><img class="sticker-icon" src="icons/react.svg" alt="" width="48" height="48"><strong>React</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/electron.svg" alt="" width="48" height="48"><strong>Electron</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/postgresql.svg" alt="" width="48" height="48"><strong>PostgreSQL</strong></div>
+
+<div class="toolkit-card"><img class="sticker-icon" src="icons/github.svg" alt="" width="48" height="48"><strong>GitHub</strong></div>
+<div class="toolkit-card"><img class="sticker-icon" src="icons/visual-studio.svg" alt="" width="48" height="48"><strong>Visual Studio</strong></div>
+</div>
+</section>
+<!-- ===== EXPERIENCE ===== -->
             <section class="wrap detail" id="experience">
                 <p class="label">
                     03 / Experience
@@ -1033,44 +1154,22 @@
                 <h2>
                     My journey
                 </h2>
-                <div class="job">
+                <div class="job job-with-photo">
                     <span>
-                        2024 — Present
+                        2018 - 2025
                     </span>
                     <div>
                         <h3>
-                            Independent Photographer
+                            Graphic Artist
                         </h3>
                         <p>
-                            Sample role · Photography and visual storytelling.
+                            Graphic Artist · JarSportswear 
                         </p>
                     </div>
-                </div>
-                <div class="job">
-                    <span>
-                        2022 — 2024
-                    </span>
-                    <div>
-                        <h3>
-                            Creative Designer
-                        </h3>
-                        <p>
-                            Sample role · Editorial and visual design.
-                        </p>
-                    </div>
-                </div>
-                <div class="job">
-                    <span>
-                        2020 — 2022
-                    </span>
-                    <div>
-                        <h3>
-                            Junior Designer
-                        </h3>
-                        <p>
-                            Sample role · Creative production.
-                        </p>
-                    </div>
+                    <img class="experience-photo"
+                         src="photos/experience/jarsportswear.png"
+                         alt="JarSportswear"
+                         loading="lazy">
                 </div>
             </section>
             <!-- ===== ABOUT ===== -->
@@ -1079,10 +1178,10 @@
                     04 / About
                 </p>
                 <h2>
-                    Behind the camera
+                    About me
                 </h2>
                 <p>
-                    Most of my projects start with a walk and no particular destination. I'm drawn to changing light, quiet landscapes, and the details that disappear when you're in a hurry.
+                    I focus on apparel graphics, jersey concepts, vector artwork, and print-ready visual design.
                 </p>
             </section>
             <!-- ===== CONTACT ===== -->
@@ -1093,9 +1192,22 @@
                 <h2>
                     Have a project in mind?
                 </h2>
-                <a href="mailto:hello@example.com">
-                    hello@example.com ↗
-                </a>
+                <!-- Replace the sample contact details and links below. -->
+                <div class="contact-links">
+                    <a href="tel:+639815738898">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 2.1L7.7 10a16 16 0 0 0 6.3 6.3l1.2-1.3a2 2 0 0 1 2.1-.6l3 .5a2 2 0 0 1 1.7 2z"/></svg>
+                        <span>Contact Me</span>
+                    </a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=xxxxaphxxxx@gmail.com&su=Project%20Inquiry&body=Hello!"
+                        target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16"/><path d="m2 5 10 8 10-8"/></svg>
+                        <span>Email Me</span>
+                    </a>
+                    <a href="https://www.facebook.com/AyEL1003" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        <span>Facebook</span>
+                    </a>
+                </div>
             </section>
             <!-- ===== WRAP QUOTE ===== -->
             <section class="wrap quote">
@@ -1103,15 +1215,12 @@
                     A thought to leave you with
                 </p>
                 <blockquote>
-                    “Find beauty in the things others overlook.”
+                    “Just because you are not blooming doesn't mean you are not growing”
                 </blockquote>
-                <p>
-                    — Portfolio motto
-                </p>
             </section>
         </main>
         <footer>
-            © 2026 Alex Rivera
+            © 2026 Al Racelis
         </footer>
         <dialog aria-labelledby="caption" id="lightbox">
             <div class="heading">
@@ -1132,13 +1241,29 @@
             </div>
         </dialog>
         <script>
-            const photos = [['1441974231531-c6227db76b6e', 'Sunlight filtering through a forest'], ['1470770841072-f978cf4d019e', 'Mountain landscape beside a lake'], ['1518837695005-2083093ee35b', 'Open water beneath a pale sky'], ['1472396961693-142e6e269027', 'Wildlife among forest trees']];
-        const projects = [['demo0', 'Brand identity', 'Graphic design'], ['demo1', 'Website development', 'Web design'], ['demo2', 'Desktop application', 'Software development'], ['demo3', 'Apparel design', 'Digital design']];
-        const demoAssets = { "1441974231531-c6227db76b6e": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCIgdmlld0JveD0iMCAwIDEwMDAgNjUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2U4ZDZhMiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzlkYmI5MSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9Ijc2MCIgY3k9IjE1MCIgcj0iNzUiIGZpbGw9IiNlOGQ2YTIiLz48cGF0aCBkPSJNMCA0NDAgMjIwIDE5MCA0MDAgMzkwIDU4MCAxNDAgODUwIDQyMCAxMDAwIDI2MFY2NTBIMFoiIGZpbGw9IiM5ZGJiOTEiLz48cGF0aCBkPSJNMCA1MTAgMTgwIDM1MCAzNTAgNDkwIDYzMCAzMDAgODUwIDQ5MCAxMDAwIDM5MFY2NTBIMFoiIGZpbGw9IiMyMDNlMzUiLz48cGF0aCBkPSJNMCA1NTAgUTI1MCA0OTAgNTAwIDU2MCBUMTAwMCA1NDBWNjUwSDBaIiBmaWxsPSIjOWRiYjkxIiBvcGFjaXR5PSIuNjUiLz48dGV4dCB4PSIzNSIgeT0iNTUiIGZpbGw9IiMyMDNlMzUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iNSI+RklFTEQgTk9URVMgLyAwMTwvdGV4dD48L3N2Zz4=", "1470770841072-f978cf4d019e": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCIgdmlld0JveD0iMCAwIDEwMDAgNjUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2U4ZDliZCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E5YzdkMyIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9Ijc2MCIgY3k9IjE1MCIgcj0iNzUiIGZpbGw9IiNlOGQ5YmQiLz48cGF0aCBkPSJNMCA0NDAgMjIwIDE5MCA0MDAgMzkwIDU4MCAxNDAgODUwIDQyMCAxMDAwIDI2MFY2NTBIMFoiIGZpbGw9IiNhOWM3ZDMiLz48cGF0aCBkPSJNMCA1MTAgMTgwIDM1MCAzNTAgNDkwIDYzMCAzMDAgODUwIDQ5MCAxMDAwIDM5MFY2NTBIMFoiIGZpbGw9IiMzNTRjNjUiLz48cGF0aCBkPSJNMCA1NTAgUTI1MCA0OTAgNTAwIDU2MCBUMTAwMCA1NDBWNjUwSDBaIiBmaWxsPSIjYTljN2QzIiBvcGFjaXR5PSIuNjUiLz48dGV4dCB4PSIzNSIgeT0iNTUiIGZpbGw9IiMzNTRjNjUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iNSI+RklFTEQgTk9URVMgLyAwMjwvdGV4dD48L3N2Zz4=", "1518837695005-2083093ee35b": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCIgdmlld0JveD0iMCAwIDEwMDAgNjUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2YwZGZjNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzc5YjljMSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9Ijc2MCIgY3k9IjE1MCIgcj0iNzUiIGZpbGw9IiNmMGRmYzYiLz48cGF0aCBkPSJNMCA0NDAgMjIwIDE5MCA0MDAgMzkwIDU4MCAxNDAgODUwIDQyMCAxMDAwIDI2MFY2NTBIMFoiIGZpbGw9IiM3OWI5YzEiLz48cGF0aCBkPSJNMCA1MTAgMTgwIDM1MCAzNTAgNDkwIDYzMCAzMDAgODUwIDQ5MCAxMDAwIDM5MFY2NTBIMFoiIGZpbGw9IiMyMzViNzAiLz48cGF0aCBkPSJNMCA1NTAgUTI1MCA0OTAgNTAwIDU2MCBUMTAwMCA1NDBWNjUwSDBaIiBmaWxsPSIjNzliOWMxIiBvcGFjaXR5PSIuNjUiLz48dGV4dCB4PSIzNSIgeT0iNTUiIGZpbGw9IiMyMzViNzAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iNSI+RklFTEQgTk9URVMgLyAwMzwvdGV4dD48L3N2Zz4=", "1472396961693-142e6e269027": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCIgdmlld0JveD0iMCAwIDEwMDAgNjUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2U0ZDVhYyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2I2YTE3YSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9Ijc2MCIgY3k9IjE1MCIgcj0iNzUiIGZpbGw9IiNlNGQ1YWMiLz48cGF0aCBkPSJNMCA0NDAgMjIwIDE5MCA0MDAgMzkwIDU4MCAxNDAgODUwIDQyMCAxMDAwIDI2MFY2NTBIMFoiIGZpbGw9IiNiNmExN2EiLz48cGF0aCBkPSJNMCA1MTAgMTgwIDM1MCAzNTAgNDkwIDYzMCAzMDAgODUwIDQ5MCAxMDAwIDM5MFY2NTBIMFoiIGZpbGw9IiM2NTRjMzkiLz48cGF0aCBkPSJNMCA1NTAgUTI1MCA0OTAgNTAwIDU2MCBUMTAwMCA1NDBWNjUwSDBaIiBmaWxsPSIjYjZhMTdhIiBvcGFjaXR5PSIuNjUiLz48dGV4dCB4PSIzNSIgeT0iNTUiIGZpbGw9IiM2NTRjMzkiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iNSI+RklFTEQgTk9URVMgLyAwNDwvdGV4dD48L3N2Zz4=", "demo0": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCI+PHJlY3Qgd2lkdGg9IjEwMDAiIGhlaWdodD0iNjUwIiBmaWxsPSIjOWRiYjkxIi8+PHJlY3QgeD0iMTEwIiB5PSI5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NzAiIHJ4PSIxMiIgZmlsbD0iI2U4ZDZhMiIvPjxyZWN0IHg9IjE0NSIgeT0iMTI1IiB3aWR0aD0iNzEwIiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzIwM2UzNSIvPjxjaXJjbGUgY3g9IjcwMCIgY3k9IjMyMCIgcj0iMTI1IiBmaWxsPSIjOWRiYjkxIi8+PHJlY3QgeD0iMTg1IiB5PSIxNzUiIHdpZHRoPSIyMDAiIGhlaWdodD0iOCIgZmlsbD0iIzlkYmI5MSIvPjx0ZXh0IHg9IjE4NSIgeT0iMzEwIiBmb250LWZhbWlseT0iR2VvcmdpYSIgZm9udC1zaXplPSI1NSIgZmlsbD0id2hpdGUiPkJSQU5EIElERU5USVRZPC90ZXh0Pjx0ZXh0IHg9IjE4NSIgeT0iMzY1IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZmlsbD0id2hpdGUiPkVkaXRvcmlhbCBkZXNpZ24gLyBEZW1vIDAxPC90ZXh0Pjwvc3ZnPg==", "demo1": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCI+PHJlY3Qgd2lkdGg9IjEwMDAiIGhlaWdodD0iNjUwIiBmaWxsPSIjYTljN2QzIi8+PHJlY3QgeD0iMTEwIiB5PSI5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NzAiIHJ4PSIxMiIgZmlsbD0iI2U4ZDliZCIvPjxyZWN0IHg9IjE0NSIgeT0iMTI1IiB3aWR0aD0iNzEwIiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzM1NGM2NSIvPjxjaXJjbGUgY3g9IjcwMCIgY3k9IjMyMCIgcj0iMTI1IiBmaWxsPSIjYTljN2QzIi8+PHJlY3QgeD0iMTg1IiB5PSIxNzUiIHdpZHRoPSIyMDAiIGhlaWdodD0iOCIgZmlsbD0iI2E5YzdkMyIvPjx0ZXh0IHg9IjE4NSIgeT0iMzEwIiBmb250LWZhbWlseT0iR2VvcmdpYSIgZm9udC1zaXplPSI1NSIgZmlsbD0id2hpdGUiPldFQiBERVNJR048L3RleHQ+PHRleHQgeD0iMTg1IiB5PSIzNjUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmaWxsPSJ3aGl0ZSI+RGlnaXRhbCBleHBlcmllbmNlIC8gRGVtbyAwMjwvdGV4dD48L3N2Zz4=", "demo2": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCI+PHJlY3Qgd2lkdGg9IjEwMDAiIGhlaWdodD0iNjUwIiBmaWxsPSIjNzliOWMxIi8+PHJlY3QgeD0iMTEwIiB5PSI5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NzAiIHJ4PSIxMiIgZmlsbD0iI2YwZGZjNiIvPjxyZWN0IHg9IjE0NSIgeT0iMTI1IiB3aWR0aD0iNzEwIiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzIzNWI3MCIvPjxjaXJjbGUgY3g9IjcwMCIgY3k9IjMyMCIgcj0iMTI1IiBmaWxsPSIjNzliOWMxIi8+PHJlY3QgeD0iMTg1IiB5PSIxNzUiIHdpZHRoPSIyMDAiIGhlaWdodD0iOCIgZmlsbD0iIzc5YjljMSIvPjx0ZXh0IHg9IjE4NSIgeT0iMzEwIiBmb250LWZhbWlseT0iR2VvcmdpYSIgZm9udC1zaXplPSI1NSIgZmlsbD0id2hpdGUiPkRFU0tUT1AgQVBQPC90ZXh0Pjx0ZXh0IHg9IjE4NSIgeT0iMzY1IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZmlsbD0id2hpdGUiPkludGVyZmFjZSBjb25jZXB0IC8gRGVtbyAwMzwvdGV4dD48L3N2Zz4=", "demo3": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjY1MCI+PHJlY3Qgd2lkdGg9IjEwMDAiIGhlaWdodD0iNjUwIiBmaWxsPSIjYjZhMTdhIi8+PHJlY3QgeD0iMTEwIiB5PSI5MCIgd2lkdGg9Ijc4MCIgaGVpZ2h0PSI0NzAiIHJ4PSIxMiIgZmlsbD0iI2U0ZDVhYyIvPjxyZWN0IHg9IjE0NSIgeT0iMTI1IiB3aWR0aD0iNzEwIiBoZWlnaHQ9IjQwMCIgZmlsbD0iIzY1NGMzOSIvPjxjaXJjbGUgY3g9IjcwMCIgY3k9IjMyMCIgcj0iMTI1IiBmaWxsPSIjYjZhMTdhIi8+PHJlY3QgeD0iMTg1IiB5PSIxNzUiIHdpZHRoPSIyMDAiIGhlaWdodD0iOCIgZmlsbD0iI2I2YTE3YSIvPjx0ZXh0IHg9IjE4NSIgeT0iMzEwIiBmb250LWZhbWlseT0iR2VvcmdpYSIgZm9udC1zaXplPSI1NSIgZmlsbD0id2hpdGUiPkFQUEFSRUw8L3RleHQ+PHRleHQgeD0iMTg1IiB5PSIzNjUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmaWxsPSJ3aGl0ZSI+R3JhcGhpYyBkZXNpZ24gLyBEZW1vIDA0PC90ZXh0Pjwvc3ZnPg==" };
-        const url = (id, w) => id.startsWith("demo") ? demoAssets[id] : `https://images.unsplash.com/photo-${id}?w=${w}&auto=format&fit=crop`;
-        const original = document.querySelector('#original'), track = document.querySelector('.track'), gallery = document.querySelector('#gallery'), motion = document.querySelector('#motion'), dialog = document.querySelector('#lightbox');
+            const photos = [
+    [
+        "photos/gallery/01.jpg",
+        "Gallery photo 1"
+    ],
+    [
+        "photos/gallery/02.jpg",
+        "Gallery photo 2"
+    ],
+    [
+        "photos/gallery/03.jpg",
+        "Gallery photo 3"
+    ],
+    [
+        "photos/gallery/04.jpg",
+        "Gallery photo 4"
+    ]
+];
+        const projects = [['demo0', 'Basketball Jersey', 'Jersey Sublimation'], ['demo1', 'Sportswear Design', 'Jersey Clothing Sublimation'], ['demo2', 'T-shirt Design', 'Clothing'], ['demo3', 'Logo Design', 'Logo'], ["demo4", "AI Clothing & Attendance System", "Development"], ["demo5", "Desktop Admin Management System", "Development"], ["demo6", "Manga Downloader Extension", "Development"], ["demo7", "Reviewer Generator", "Development"], ["demo8", "2D Pixel MMORPG", "Development"]];
+        const url = (path) => path;
+        const original = document.querySelector('#original'), track = document.querySelector('.track'), gallery = document.querySelector('#gallery'), dialog = document.querySelector('#lightbox');
         let items = photos, index = 0, trigger;
-        function makePhoto(item, i, list) { const b = document.createElement('button'); b.className = 'photo'; b.setAttribute('aria-label', 'Expand ' + item[1]); const img = document.createElement('img'); img.onerror = () => { img.onerror = null; img.src = demoAssets[item[0]]; }; img.src = url(item[0], 700); img.alt = item[1]; b.append(img); b.onclick = () => openPhoto(list, i, b); return b; }
+        function makePhoto(item, i, list) { const b = document.createElement('button'); b.className = 'photo'; b.setAttribute('aria-label', 'Expand ' + item[1]); const img = document.createElement('img'); img.src = url(item[0], 700); img.alt = item[1]; b.append(img); b.onclick = () => openPhoto(list, i, b); return b; }
         function fill(group, duplicate = false) { photos.forEach((p, i) => { const b = makePhoto(p, i, photos); if (duplicate)
             b.tabIndex = -1; group.append(b); }); }
         fill(original);
@@ -1154,10 +1279,89 @@
             fill(extra, true);
             track.append(extra);
         }
-        const variants = [['Logo concept', 'Stationery', 'Brand guidelines'], ['Homepage', 'About page', 'Mobile layout'], ['Dashboard', 'Records view', 'Settings panel'], ['Front design', 'Back design', 'Detail view']];
-        projects.forEach((p, i) => { const a = document.createElement('article'); const h = document.createElement('h3'); h.textContent = p[1]; a.append(h); const slides = document.createElement('div'); slides.className = 'project-slides'; slides.setAttribute('aria-label', p[1] + ' images'); const list = variants[i].map((name, j) => { const id = `demo-${i}-${j}`; const colors = ['#496440', '#354c65', '#654c39', '#785b78']; const c = colors[i]; const shapes = j === 0 ? `<rect x="100" y="100" width="800" height="450" rx="16" fill="white"/><rect x="130" y="130" width="740" height="55" fill="${c}"/><rect x="150" y="220" width="330" height="250" fill="${c}" opacity=".7"/><rect x="520" y="240" width="300" height="20" fill="${c}"/><rect x="520" y="285" width="240" height="12" fill="${c}" opacity=".5"/>` : j === 1 ? `<rect x="120" y="110" width="480" height="420" rx="12" fill="white"/><rect x="630" y="160" width="250" height="320" rx="12" fill="${c}"/><circle cx="360" cy="300" r="110" fill="${c}" opacity=".65"/>` : `<rect x="320" y="65" width="360" height="520" rx="25" fill="${c}"/><rect x="340" y="95" width="320" height="460" rx="12" fill="white"/><rect x="365" y="140" width="270" height="170" fill="${c}" opacity=".7"/><rect x="365" y="340" width="220" height="18" fill="${c}"/><rect x="365" y="385" width="180" height="12" fill="${c}" opacity=".5"/>`; demoAssets[id] = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650"><rect width="1000" height="650" fill="#e3e4dc"/>${shapes}<text x="30" y="40" font-family="sans-serif" font-size="22" fill="${c}">${p[1]} / ${name}</text><text x="30" y="625" font-family="sans-serif" font-size="18" fill="${c}">DEMO CONCEPT / 0${j + 1}</text></svg>`); return [id, p[1] + ' — ' + name]; }); list.forEach((item, j) => slides.append(makePhoto(item, j, list))); a.append(slides); const controls = document.createElement('div'); controls.className = 'slide-controls'; const prev = document.createElement('button'), next = document.createElement('button'), dots = document.createElement('div'); prev.textContent = '←'; next.textContent = '→'; prev.setAttribute('aria-label', 'Previous ' + p[1] + ' image'); next.setAttribute('aria-label', 'Next ' + p[1] + ' image'); dots.className = 'slide-dots'; let current = 0; function go(j) { current = (j + list.length) % list.length; slides.scrollTo({ left: current * slides.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); sync(); } function sync() { [...dots.children].forEach((b, j) => b.setAttribute('aria-current', String(j === current))); } list.forEach((_, j) => { const b = document.createElement('button'); b.setAttribute('aria-label', 'Image ' + (j + 1)); b.onclick = () => go(j); dots.append(b); }); prev.onclick = () => go(current - 1); next.onclick = () => go(current + 1); slides.addEventListener('scroll', () => { current = Math.round(slides.scrollLeft / slides.clientWidth); sync(); }, { passive: true }); const top = document.createElement("div"); top.className = "project-top"; a.prepend(top); top.append(h, dots); document.querySelector('#projectList').append(a); sync(); });
-        motion.onclick = () => { motion.textContent = gallery.classList.toggle('paused') ? 'Play' : 'Pause'; };
-        function render() { const p = items[index]; const img = document.querySelector('#large'); img.onerror = () => { img.onerror = null; img.src = demoAssets[p[0]]; }; img.src = url(p[0], 1800); img.alt = p[1]; document.querySelector('#caption').textContent = p[1]; document.querySelector('#counter').textContent = `${index + 1} / ${items.length}`; }
+        // Local project image paths: edit these to add or replace images.
+        const projectImages = [
+    [
+        "photos/selected-work/jersey/basketball/01.jpg",
+        "photos/selected-work/jersey/basketball/02.jpg",
+        "photos/selected-work/jersey/basketball/03.jpg"
+    ],
+    [
+        "photos/selected-work/sublimation/sportswear/01.jpg",
+        "photos/selected-work/sublimation/sportswear/02.jpg",
+        "photos/selected-work/sublimation/sportswear/03.jpg"
+    ],
+    [
+        "photos/selected-work/clothing/t-shirt/01.jpg",
+        "photos/selected-work/clothing/t-shirt/02.jpg",
+        "photos/selected-work/clothing/t-shirt/03.jpg"
+    ],
+    [
+        "photos/selected-work/logo/logo-design/01.jpg",
+        "photos/selected-work/logo/logo-design/02.jpg",
+        "photos/selected-work/logo/logo-design/03.jpg"
+    ],
+    [
+        "photos/selected-work/development/capstone/01.jpg",
+        "photos/selected-work/development/capstone/02.jpg",
+        "photos/selected-work/development/capstone/03.jpg"
+    ],
+    [
+        "photos/selected-work/development/admin-system/01.jpg",
+        "photos/selected-work/development/admin-system/02.jpg",
+        "photos/selected-work/development/admin-system/03.jpg"
+    ],
+    [
+        "photos/selected-work/development/manga-extension/01.jpg",
+        "photos/selected-work/development/manga-extension/02.jpg",
+        "photos/selected-work/development/manga-extension/03.jpg"
+    ],
+    [
+        "photos/selected-work/development/reviewer/01.jpg",
+        "photos/selected-work/development/reviewer/02.jpg",
+        "photos/selected-work/development/reviewer/03.jpg"
+    ],
+    [
+        "photos/selected-work/development/mmorpg/01.jpg",
+        "photos/selected-work/development/mmorpg/02.jpg",
+        "photos/selected-work/development/mmorpg/03.jpg"
+    ]
+];
+        const technicalProjects = [["AI Clothing & Attendance System", "Capstone project", "Offline desktop system for facial recognition, clothing compliance and attendance logging.", ["Python", "React", "Electron", "PostgreSQL", "OpenCV"]], ["Desktop Admin Management System", "Technical project", "Desktop administration interface with user management and role-based access.", ["React", "Electron", "PostgreSQL"]], ["Manga Downloader Extension", "Technical project", "Browser extension for organizing and exporting chapter images.", ["JavaScript", "HTML", "CSS"]], ["Reviewer Generator", "Technical project", "Exam and reviewer generation interface with local history.", ["React", "JavaScript", "Capacitor"]], ["2D Pixel MMORPG", "In development / concept", "Pixel game concept with character classes, combat and quests.", ["JavaScript", "Phaser"]]];
+        const variants = [['Reference preview', 'Layout concept', 'Detail concept'], ['Reference preview', 'Layout concept', 'Detail concept'], ['Reference preview', 'Layout concept', 'Detail concept'], ['Reference preview', 'Layout concept', 'Detail concept']];
+        technicalProjects.forEach(() => variants.push(["Interface concept", "Feature overview", "Layout concept"]));
+        projects.forEach((p, i) => { const a = document.createElement('article'); a.dataset.categories = p[2]; const h = document.createElement('h3'); h.textContent = p[1]; a.append(h); const slides = document.createElement('div'); slides.className = 'project-slides'; slides.setAttribute('aria-label', p[1] + ' images'); const list = projectImages[i].map((path, j) => [path, p[1] + ' — ' + (variants[i][j] || 'Image ' + (j + 1))]); list.forEach((item, j) => slides.append(makePhoto(item, j, list))); a.append(slides); const controls = document.createElement('div'); controls.className = 'slide-controls'; const prev = document.createElement('button'), next = document.createElement('button'), dots = document.createElement('div'); prev.textContent = '←'; next.textContent = '→'; prev.setAttribute('aria-label', 'Previous ' + p[1] + ' image'); next.setAttribute('aria-label', 'Next ' + p[1] + ' image'); dots.className = 'slide-dots'; let current = 0; function go(j) { current = (j + list.length) % list.length; slides.scrollTo({ left: current * slides.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); sync(); } function sync() { [...dots.children].forEach((b, j) => b.setAttribute('aria-current', String(j === current))); } list.forEach((_, j) => { const b = document.createElement('button'); b.setAttribute('aria-label', 'Image ' + (j + 1)); b.onclick = () => go(j); dots.append(b); }); prev.onclick = () => go(current - 1); next.onclick = () => go(current + 1); slides.addEventListener('scroll', () => { current = Math.round(slides.scrollLeft / slides.clientWidth); sync(); }, { passive: true }); const top = document.createElement("div"); top.className = "project-top"; a.prepend(top); top.append(h, dots); document.querySelector('#projectList').append(a); sync(); });
+
+        // Technical project descriptions and editable technology stacks.
+        document.querySelectorAll('#projectList article').forEach((card, i) => {
+            if (i < 4) return;
+            const [name, type, description, stack] = technicalProjects[i - 4];
+            const details = document.createElement('div');
+            details.className = 'technical-details';
+            const label = document.createElement('p'); label.className = 'label'; label.textContent = type;
+            const text = document.createElement('p'); text.textContent = description;
+            const tags = document.createElement('div'); tags.className = 'tech-tags';
+            stack.forEach(tech => { const tag = document.createElement('span'); tag.textContent = tech; tags.append(tag); });
+            details.append(label, text, tags);
+            // Add real source/demo URLs here when available.
+            card.append(details);
+        });
+        document.querySelector('#filters').addEventListener('click', e => {
+            const button = e.target.closest('button[data-filter]');
+            if (!button) return;
+            const category = button.dataset.filter;
+            document.querySelectorAll('#filters button').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+            let count = 0;
+            document.querySelectorAll('#projectList article').forEach(card => {
+                const matches = category === 'All Works' || card.dataset.categories.split(' ').includes(category);
+                card.hidden = !matches || (category === 'All Works' && count >= 4);
+                if (!card.hidden) count++;
+            });
+            document.querySelector('#emptyProjects').hidden = count !== 0;
+        });
+        // Apply the default four-card limit on initial load.
+        document.querySelector('#filters button[data-filter="All Works"]').click();
+        function render() { const p = items[index]; const img = document.querySelector('#large'); img.src = url(p[0], 1800); img.alt = p[1]; document.querySelector('#caption').textContent = p[1]; document.querySelector('#counter').textContent = `${index + 1} / ${items.length}`; }
         function openPhoto(list, i, b) { items = list; index = i; trigger = b; render(); document.body.classList.add('preview'); dialog.showModal(); }
         function step(n) { index = (index + n + items.length) % items.length; render(); }
         document.querySelector('#close').onclick = () => dialog.close();
@@ -1209,7 +1413,7 @@
             offset = ((offset % width) + width) % width;
             track.style.transform = `translateX(${-offset}px)`;
         } }
-        function frame(t) { const dt = last ? Math.min(t - last, 50) : 0; last = t; if (!held && !reduced.matches && !gallery.classList.contains('paused') && !dialog.open) {
+        function frame(t) { const dt = last ? Math.min(t - last, 50) : 0; last = t; if (!held && !reduced.matches && !dialog.open) {
             offset += dt * .035;
             paint();
         } requestAnimationFrame(frame); }
